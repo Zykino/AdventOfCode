@@ -9,12 +9,12 @@ fn main() {
     let repo_path = PathBuf::from(env!("CARGO_MANIFEST_DIR")); // TODO: Get from cli args, and default to this.
 
     let mut day_1_input_path = repo_path.clone();
-    day_1_input_path.push("src/day_1_input.txt");
+    day_1_input_path.push("src/day_1/input.txt");
     let day_1_input = fs::read_to_string(day_1_input_path).expect("Day 1 input file is readable");
     d1(day_1_input);
 
     let mut day_2_input_path = repo_path.clone();
-    day_2_input_path.push("src/day_2/day_2_input.txt");
+    day_2_input_path.push("src/day_2/input.txt");
     let day_2_input = fs::read_to_string(day_2_input_path).expect("Day 2 input file is readable");
     d2(day_2_input);
 }
